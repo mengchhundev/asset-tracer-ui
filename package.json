@@ -24,7 +24,7 @@
     "axios": "^1.4.0",
     "boxicons": "^2.1.4",
     "daisyui": "^2.51.6",
-    "firebase": "^9.21.0",
+    "firebase": "^13.5.0",
     "flowbite": "^1.6.5",
     "formik": "^2.2.9",
     "i": "^0.3.7",
